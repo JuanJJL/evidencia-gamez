@@ -1,1 +1,1 @@
-HOLA PROFE SOY JUAN JOSE JARAMILLO Y ESTOY ENFEMO.
+Hola profe estoy enfermo y soy Juan José Jaramillo.
